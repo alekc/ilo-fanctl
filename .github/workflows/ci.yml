@@ -36,7 +36,7 @@ env:
   # Pinned to a patch, not a minor: a linter that updates itself turns an
   # unrelated pull request red for a check that was not in the tree when it
   # was opened.
-  GOLANGCI_LINT_VERSION: v2.13.2
+  GOLANGCI_LINT_VERSION: v2.15.0
 
 jobs:
   lint:
